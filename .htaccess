@@ -1,0 +1,15 @@
+RewriteEngine On
+
+# Jika Anda ingin URL yang lebih bersih (tanpa index.php)
+# Contoh: http://192.168.204.195/tracker/api/location
+# akan diarahkan ke /api/index.php
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api/(.*)$ api/index.php [QSA,L]
+
+# Izinkan akses langsung ke file PHP di api/v1/
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
