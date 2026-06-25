@@ -1,0 +1,1176 @@
+Array
+(
+    [timestamp] => 2026-06-13 17:51:01
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.687872,"tst":1781365860,"lon":109.0504846,"alt":0,"vel":0,"acc":7,"bs":0,"batt":0,"bear":0}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 101
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:02
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.687872,"lon":109.0504846,"acc":7,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365861}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 94
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:03
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.687872,"lon":109.0504846,"acc":7,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365862}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 94
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:08
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878943,"lon":109.0504506,"acc":18,"alt":28,"vel":0.1,"batt":72,"bs":1,"tst":1781365867}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 98
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:13
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.687898,"lon":109.050428,"acc":12,"alt":28,"vel":0.1,"batt":72,"bs":1,"tst":1781365872,"bear":281.6614685058594}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 121
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:18
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878981,"lon":109.0504283,"acc":8,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365877}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:23
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878981,"lon":109.0504283,"acc":6,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365882}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:28
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878837,"lon":109.0504472,"acc":5,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365887}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:33
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365892}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:38
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365897}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:43
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365902}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:48
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365907}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:53
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365912}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:51:58
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365917}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:03
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878842,"lon":109.0504469,"acc":4,"alt":28,"vel":0,"batt":72,"bs":1,"tst":1781365922}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:08
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878854,"lon":109.0504526,"acc":4,"alt":26,"vel":0,"batt":72,"bs":1,"tst":1781365927}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:13
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365932}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:18
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365937}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:23
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365942}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:28
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365947}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:33
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365952}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:38
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365957}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:43
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6878869,"lon":109.0504537,"acc":3,"alt":27,"vel":0,"batt":72,"bs":1,"tst":1781365962}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:48
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.687903,"lon":109.0504454,"acc":3,"alt":29,"vel":0.1,"batt":72,"bs":1,"tst":1781365967}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 96
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:53
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":3,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781365972}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:52:58
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":3,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781365977}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:03
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":3,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781365982}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:08
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":3,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781365987}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:13
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781365992}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:18
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781365997}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:23
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366002}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:28
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366007}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:33
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366012}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:38
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366017}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:43
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366022}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:48
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366027}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:53
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366032}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:53:58
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366037}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:54:03
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366042}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:54:08
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366047}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:54:13
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":72,"bs":1,"tst":1781366052}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---
+Array
+(
+    [timestamp] => 2026-06-13 17:54:18
+    [method] => POST
+    [content_type] => application/json; charset=UTF-8
+    [raw_input] => {"lat":-7.6879032,"lon":109.0504454,"acc":2,"alt":29,"vel":0,"batt":71,"bs":1,"tst":1781366057}
+    [post_data] => Array
+        (
+        )
+
+    [get_data] => Array
+        (
+        )
+
+    [headers] => Array
+        (
+            [Content-Type] => application/json; charset=UTF-8
+            [Accept] => application/json
+            [Content-Length] => 95
+            [User-Agent] => Dalvik/2.1.0 (Linux; U; Android 14; SM-A135F Build/UP1A.231005.007)
+            [Host] => 192.168.204.195
+            [Connection] => Keep-Alive
+            [Accept-Encoding] => gzip
+        )
+
+)
+
+---

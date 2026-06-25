@@ -1,0 +1,36 @@
+aplikasi_akuntansi/
+│
+├── config/
+│   └── database.php
+│
+├── includes/
+│   ├── session.php
+│   ├── functions.php
+│   └── header.php
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+│
+├── vendor/
+│   └── fpdf/           (library FPDF)
+│
+├── pages/
+│   ├── dashboard.php
+│   ├── coa.php
+│   ├── jurnal.php
+│   ├── jurnal_form.php
+│   ├── laba_rugi.php
+│   ├── neraca.php
+│   ├── perubahan_ekuitas.php
+│   ├── arus_kas.php
+│   ├── neraca_lajur.php
+│   ├── periode.php
+│   └── pengaturan.php
+│
+├── login.php
+├── logout.php
+├── index.php           
+└── .htaccess
