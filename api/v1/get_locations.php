@@ -3,9 +3,7 @@
  * API GET LOKASI TERBARU UNTUK LIVE MAP
  */
 
-// ========== PERBAIKAN UTAMA ==========
 date_default_timezone_set('Asia/Jakarta');
-// ======================================
 
 header("Content-Type: application/json");
 header("Access-Control-Allow-Origin: *");
@@ -70,41 +68,62 @@ $device_filter = $_GET['device_id'] ?? null;
 $limit = isset($_GET['limit']) ? (int)$_GET['limit'] : 200;
 if ($limit > 500) { $limit = 500; }
 
-$sql = "SELECT 
-            l1.*,
-            COALESCE(dk.employee_name, l1.device_id) as employee_name,
-            dk.department,
-            dk.phone_number
-        FROM gps_locations l1 
-        LEFT JOIN device_api_keys dk ON l1.device_id = dk.device_id
-        INNER JOIN (
-            SELECT device_id, MAX(device_timestamp) as max_timestamp 
-            FROM gps_locations 
-            WHERE 1=1 
-";
-
 $params = [];
 
+// ====== LOGIKA QUERY PERJALANAN RUTE ======
 if ($device_filter) {
-    $sql .= " AND device_id = :device_id ";
+    // Jika sedang menekan tombol Track pada 1 device, ambil riwayat perjalanan (banyak titik)
+    $sql = "SELECT l1.*, 
+                COALESCE(dk.employee_name, l1.device_id) as employee_name,
+                dk.department, dk.phone_number
+            FROM gps_locations l1 
+            LEFT JOIN device_api_keys dk ON l1.device_id = dk.device_id
+            WHERE l1.device_id = :device_id ";
+    
     $params[':device_id'] = $device_filter;
-}
-
-if ($isAuthenticated && $current_user && $current_user['role'] !== 'admin') {
-    $device_ids = json_decode($current_user['device_ids'] ?? '[]', true);
-    if (!empty($device_ids)) {
-        $placeholders = implode(',', array_fill(0, count($device_ids), '?'));
-        $sql .= " AND device_id IN ($placeholders) ";
-        foreach ($device_ids as $i => $did) {
-            $params[":device_id_$i"] = $did;
+    
+    if ($isAuthenticated && $current_user && $current_user['role'] !== 'admin') {
+        $device_ids = json_decode($current_user['device_ids'] ?? '[]', true);
+        if (!in_array($device_filter, $device_ids)) {
+            $sql .= " AND 1=0 "; 
         }
     }
+    
+    $sql .= " ORDER BY l1.device_timestamp DESC LIMIT :limit";
+    
+} else {
+    // Jika melihat semua device di dashboard, cukup ambil 1 titik terakhir saja per device
+    $sql = "SELECT 
+                l1.*,
+                COALESCE(dk.employee_name, l1.device_id) as employee_name,
+                dk.department,
+                dk.phone_number
+            FROM gps_locations l1 
+            LEFT JOIN device_api_keys dk ON l1.device_id = dk.device_id
+            INNER JOIN (
+                SELECT device_id, MAX(device_timestamp) as max_timestamp 
+                FROM gps_locations 
+                WHERE 1=1 ";
+    
+    if ($isAuthenticated && $current_user && $current_user['role'] !== 'admin') {
+        $device_ids = json_decode($current_user['device_ids'] ?? '[]', true);
+        if (!empty($device_ids)) {
+            $placeholders = implode(',', array_fill(0, count($device_ids), '?'));
+            $sql .= " AND device_id IN ($placeholders) ";
+            foreach ($device_ids as $i => $did) {
+                $params[":device_id_$i"] = $did;
+            }
+        } else {
+            $sql .= " AND 1=0 ";
+        }
+    }
+    
+    $sql .= " GROUP BY device_id
+            ) l2 ON l1.device_id = l2.device_id AND l1.device_timestamp = l2.max_timestamp
+            ORDER BY l1.device_timestamp DESC
+            LIMIT :limit";
 }
-
-$sql .= " GROUP BY device_id
-        ) l2 ON l1.device_id = l2.device_id AND l1.device_timestamp = l2.max_timestamp
-        ORDER BY l1.device_timestamp DESC
-        LIMIT :limit";
+// ==========================================
 
 $stmt = $db->prepare($sql);
 foreach ($params as $key => $val) {

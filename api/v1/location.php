@@ -76,7 +76,8 @@ function isOperationalHour($db) {
 }
 
 $device_id = $_GET['device_id'] ?? $_POST['device_id'] ?? null;
-$api_key = $_GET['api_key'] ?? $_POST['api_key'] ?? null;
+// API Key tidak lagi dicek (dimatikan)
+// $api_key = $_GET['api_key'] ?? $_POST['api_key'] ?? null;
 
 if (!$device_id) {
     writeLog("Missing device_id");
@@ -84,21 +85,15 @@ if (!$device_id) {
     exit;
 }
 
-if (!$api_key) {
-    writeLog("Missing API Key for device: $device_id");
-    echo json_encode(['success' => false, 'message' => 'Missing API Key']);
-    exit;
-}
-
 $database = new Database();
 $db = $database->getConnection();
 
-$device_info = validateApiKey($db, $device_id, $api_key);
-if (!$device_info) {
-    writeLog("Invalid API Key for device: $device_id");
-    echo json_encode(['success' => false, 'message' => 'Invalid API Key']);
-    exit;
-}
+// Bypass keamanan: Langsung izinkan device_id masuk dan coba ambil nama devicenya
+$stmt = $db->prepare("SELECT * FROM device_api_keys WHERE device_id = :device_id");
+$stmt->execute([':device_id' => $device_id]);
+$device_info = $stmt->fetch();
+// Jika device terdaftar, pakai namanya, jika tidak terdaftar, pakai device_id nya
+$device_name = $device_info ? $device_info['device_name'] : $device_id;
 
 if (!isOperationalHour($db)) {
     $raw_input = file_get_contents('php://input');

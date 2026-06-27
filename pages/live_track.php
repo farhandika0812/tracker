@@ -722,27 +722,77 @@ if ($row) {
         }
     }
     
-    // ========== UPDATE MAP DENGAN DATA ==========
+    // ========== TAMBAHAN VARIABEL BARU ==========
+    var historyMarkers = null;
+
+    // ========== UPDATE MAP DENGAN DATA (VERSI BARU) ==========
     function updateMapWithData(data) {
         if (!data || data.length === 0) {
             if (marker) map.removeLayer(marker);
             if (polyline) map.removeLayer(polyline);
+            if (historyMarkers) map.removeLayer(historyMarkers);
             marker = null;
             polyline = null;
             trackPoints = [];
             return;
         }
         
+        // Buat atau bersihkan layer titik riwayat
+        if (!historyMarkers) {
+            historyMarkers = L.layerGroup().addTo(map);
+        } else {
+            historyMarkers.clearLayers();
+        }
+        
+        // Urutkan data dari waktu terlama ke terbaru
         var sortedData = [...data].sort((a, b) => 
             new Date(a.device_timestamp) - new Date(b.device_timestamp)
         );
         
         var lastPoint = sortedData[sortedData.length - 1];
-        var lat = parseFloat(lastPoint.latitude);
-        var lng = parseFloat(lastPoint.longitude);
+        var lastLat = parseFloat(lastPoint.latitude);
+        var lastLng = parseFloat(lastPoint.longitude);
         
+        trackPoints = [];
+        
+        // Looping untuk membuat rute dan titik-titik kecil di sepanjang jalan
+        sortedData.forEach(function(point, index) {
+            var lat = parseFloat(point.latitude);
+            var lng = parseFloat(point.longitude);
+            
+            // Masukkan ke array rute (garis)
+            trackPoints.push([lat, lng]);
+            
+            // JANGAN buat titik kecil untuk lokasi terakhir (karena akan ditimpa marker utama)
+            if (index < sortedData.length - 1) {
+                var pointTime = new Date(point.device_timestamp).toLocaleString('id-ID');
+                
+                // Buat titik kecil (circle)
+                var circle = L.circleMarker([lat, lng], {
+                    radius: 4,               // Ukuran titik
+                    fillColor: '#FF9800',    // Warna oranye
+                    color: '#ffffff',        // Garis tepi putih
+                    weight: 1,
+                    opacity: 1,
+                    fillOpacity: 0.9
+                });
+                
+                // Info yang muncul saat titik kecil diklik
+                var popupContent = `<div style="font-size:12px; min-width:150px;">
+                    <strong>Titik Riwayat #${index + 1}</strong><br>
+                    <i class="fas fa-clock"></i> ${pointTime}<br>
+                    <i class="fas fa-tachometer-alt"></i> Speed: ${point.speed} km/h<br>
+                    <i class="fas fa-battery-half"></i> Baterai: ${point.battery_level}%
+                </div>`;
+                
+                circle.bindPopup(popupContent);
+                historyMarkers.addLayer(circle);
+            }
+        });
+        
+        // --- PROSES MARKER UTAMA (LOKASI TERAKHIR) ---
         var isOnline = (Date.now() / 1000 - new Date(lastPoint.device_timestamp).getTime() / 1000) <= offlineTimeout;
-        var markerColor = isOnline ? '#4CAF50' : '#f44336';
+        var markerColor = isOnline ? '#4CAF50' : '#f44336'; // Hijau jika online, Merah jika offline
         
         var svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="18" height="18">
             <circle cx="10" cy="10" r="8" fill="${markerColor}" stroke="white" stroke-width="2"/>
@@ -755,32 +805,36 @@ if ($row) {
         var icon = L.divIcon({ html: svg, iconSize: [18, 18], className: 'simple-marker' });
         
         if (marker) {
-            marker.setLatLng([lat, lng]);
+            marker.setLatLng([lastLat, lastLng]);
             marker.setIcon(icon);
         } else {
-            marker = L.marker([lat, lng], { icon: icon }).addTo(map);
+            marker = L.marker([lastLat, lastLng], { icon: icon }).addTo(map);
+            if (marker.setZIndexOffset) marker.setZIndexOffset(1000); // Pastikan marker utama selalu di depan
         }
         
-        var popupContent = `<div style="min-width:200px;">
-            <strong>${lastPoint.device_id}</strong><br>
-            <i class="fas fa-map-marker-alt"></i> ${lat.toFixed(6)}, ${lng.toFixed(6)}<br>
+        var mainPopup = `<div style="min-width:200px;">
+            <strong>${lastPoint.device_id} (LOKASI TERAKHIR)</strong><br>
+            <i class="fas fa-map-marker-alt"></i> ${lastLat.toFixed(6)}, ${lastLng.toFixed(6)}<br>
             <i class="fas fa-tachometer-alt"></i> Speed: ${lastPoint.speed} km/h<br>
             <i class="fas fa-battery-full"></i> Battery: ${lastPoint.battery_level}%<br>
             <i class="far fa-clock"></i> ${new Date(lastPoint.device_timestamp).toLocaleString('id-ID')}
         </div>`;
-        marker.bindPopup(popupContent);
+        marker.bindPopup(mainPopup);
         
-        trackPoints = sortedData.map(p => [parseFloat(p.latitude), parseFloat(p.longitude)]);
-        
+        // --- PROSES GARIS RUTE ---
         if (polyline) {
             map.removeLayer(polyline);
         }
-        
         if (trackPoints.length > 1) {
             polyline = L.polyline(trackPoints, { color: '#667eea', weight: 3, opacity: 0.7 }).addTo(map);
         }
         
-        map.setView([lat, lng], map.getZoom());
+        // Fokuskan peta ke rute
+        if (trackPoints.length > 1 && map) {
+            map.fitBounds(polyline.getBounds(), { padding: [50, 50], maxZoom: 17 });
+        } else {
+            map.setView([lastLat, lastLng], map.getZoom());
+        }
     }
     
     // ========== FETCH DATA UNTUK MAP ==========
